@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tella Seshu Babu | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        header p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            margin-bottom: 20px;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.95rem;
+        }
+        .contact-info a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #1e293b;
+            border-bottom: 3px solid #38bdf8;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skill-category {
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #1e293b;
+        }
+        .skill-category h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #0f172a;
+        }
+        .skill-category p {
+            font-size: 0.9rem;
+            color: #475569;
+        }
+        .project-card, .intern-card {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            border: 1px solid #e2e8f0;
+        }
+        .project-card h3, .intern-card h3 {
+            color: #0f172a;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        .date {
+            font-size: 0.9rem;
+            color: #64748b;
+            font-weight: normal;
+        }
+        .tech-badge {
+            background: #e2e8f0;
+            color: #334155;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: #334155;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TELLA SESHU BABU</h1>
+        <p>Aspiring Data Analyst & Software Engineer</p>
+        <div class="contact-info">
+            <span>📞 +91 7330746057</span>
+            <span>✉️ <a href="mailto:sseshu649@gmail.com">sseshu649@gmail.com</a></span>
+            <span>📍 Ameerpet, Hyderabad - 500032</span>
+            <span>🔗 <a href="https://www.linkedin.com/in/tella-seshu-babu" target="_blank">LinkedIn</a></span>
+            <span>💻 <a href="https://github.com/Babu-analyst" target="_blank">GitHub</a></span>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="objective">
+            <h2>Career Objective</h2>
+            <p>Motivated Data Analyst fresher with strong knowledge of Excel, SQL, Python, and Power BI, seeking an entry-level role to apply analytical and problem-solving skills to support data-driven decisions. Enthusiastic beginner data analyst with hands-on experience through academic projects involving data analysis and reporting, eager to join a growth-focused organization to enhance operational performance through data.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="project-card">
+                <h3>Bachelor of Technology in Computer Science <span class="date">2021 - 2025</span></h3>
+                <p><strong>St. Ann's College of Engineering & Technology, Chirala</strong></p>
+                <p style="margin-top: 5px; font-weight: bold; color: #0284c7;">CGPA: 7.0</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical & Soft Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Excel (Advanced)</h3>
+                    <p>Pivot Tables, VLOOKUP, Charts, Data Cleaning</p>
+                </div>
+                <div class="skill-category">
+                    <h3>SQL / MySQL</h3>
+                    <p>Joins, Subqueries, CTEs, Functions</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Python</h3>
+                    <p>Pandas, NumPy, Matplotlib, Seaborn</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <p>Quick Learner, Good Communicator, Active Listener</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            
+            <div class="project-card">
+                <h3>Smart Blood Donation Platform <span class="date">Jan 2025 - Apr 2025</span></h3>
+                <p>Developed a Smart Blood Donation Platform implementing user roles for donors, recipients, and admins with secure login and search features.</p>
+                <ul>
+                    <li>Integrated AWS S3 for secure document/image uploads.</li>
+                    <li>Utilized AWS EC2 for robust application hosting and deployment.</li>
+                </ul>
+                <span class="tech-badge">Java</span> <span class="tech-badge">Spring Boot</span> <span class="tech-badge">MySQL</span> <span class="tech-badge">AWS EC2 & S3</span> <span class="tech-badge">HTML/CSS/JS</span>
+            </div>
+
+            <div class="project-card">
+                <h3>House Price Prediction <span class="date">Jun 2024 - Aug 2024</span></h3>
+                <p>Designed a House Price Prediction system using AI techniques to forecast property values based on various key features.</p>
+                <ul>
+                    <li>Applied machine learning algorithms like Linear Regression and Decision Trees.</li>
+                    <li>Performed thorough data cleaning, feature selection, and rigorous model evaluation.</li>
+                </ul>
+                <span class="tech-badge">Python</span> <span class="tech-badge">Machine Learning</span> <span class="tech-badge">Data Cleaning</span> <span class="tech-badge">Scikit-Learn</span>
+            </div>
+        </section>
+
+        <section id="internships">
+            <h2>Internships</h2>
+            
+            <div class="intern-card">
+                <h3>MERN Full Stack Intern <span class="date">Jan 2025 - Mar 2025</span></h3>
+                <p>Built completely responsive web applications and handled core cloud integration tasks.</p>
+                <ul>
+                    <li>Developed secure RESTful APIs and managed CRUD operations.</li>
+                    <li>Implemented state management and user authentication features.</li>
+                </ul>
+                <span class="tech-badge">MongoDB</span> <span class="tech-badge">Express.js</span> <span class="tech-badge">React.js</span> <span class="tech-badge">Node.js</span>
+            </div>
+
+            <div class="intern-card">
+                <h3>Artificial Intelligence Intern <span class="date">May 2024 - Aug 2024</span></h3>
+                <p>Gained extensive hands-on experience with core machine learning algorithms and predictive analysis.</p>
+                <ul>
+                    <li>Worked directly on real-world datasets to build highly accurate predictive models.</li>
+                    <li>Mastered data valuation, predictive frameworks, and model evaluation techniques using Python.</li>
+                </ul>
+                <span class="tech-badge">Python</span> <span class="tech-badge">AI Frameworks</span> <span class="tech-badge">Model Evaluation</span>
+            </div>
+        </section>
+
+        <section id="certificates">
+            <h2>Certifications</h2>
+            <ul>
+                <li>EDX - IBM: Introduction to JavaScript with HTML5, CSS3, and JavaScript</li>
+                <li>NPTEL - Internet of Things (IoT)</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Tella Seshu Babu. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
